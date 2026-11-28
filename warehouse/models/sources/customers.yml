@@ -1,0 +1,36 @@
+version: 2
+
+sources:
+
+  - name: customers
+    description: Raw customer data ingested into DuckDB.
+
+    schema: raw
+
+    tables:
+
+      - name: customers
+        description: Raw customer records from the ecommerce platform.
+
+        columns:
+
+          - name: customer_id
+            description: Unique identifier assigned to the customer.
+
+          - name: email
+            description: Customer email address.
+
+          - name: first_name
+            description: Customer first name.
+
+          - name: last_name
+            description: Customer last name.
+
+          - name: country_code
+            description: Customer country code.
+
+          - name: created_at
+            description: Customer creation timestamp.
+
+          - name: updated_at
+            description: Last customer record update timestamp.

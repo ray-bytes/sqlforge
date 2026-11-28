@@ -1,0 +1,33 @@
+name: sqlforge_warehouse
+
+version: "1.0.0"
+
+config-version: 2
+
+profile: sqlforge
+
+model-paths:
+  - models
+
+test-paths:
+  - tests
+
+macro-paths:
+  - macros
+
+clean-targets:
+  - target
+  - dbt_packages
+
+models:
+
+  sqlforge_warehouse:
+
+    base:
+      +materialized: view
+
+    application:
+      +materialized: view
+
+    presentation:
+      +materialized: table

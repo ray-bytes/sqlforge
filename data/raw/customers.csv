@@ -1,0 +1,9 @@
+customer_id,email,first_name,last_name,country_code,created_at,updated_at
+1001,JOHN@EXAMPLE.COM, John ,Doe,in,2026-01-10 10:30:00,2026-01-10 10:30:00
+1002,jane@example.com,Jane,Smith,US,2026-01-11 12:15:00,2026-01-11 12:15:00
+1003, john.smith@example.com ,John,Smith ,in,2026-01-12 09:00:00,2026-01-15 11:00:00
+1004,,Alice,Brown,uk,2026-01-13 14:20:00,2026-01-13 14:20:00
+1005,INVALID_EMAIL,Bob,Wilson,us,2026-01-14 16:45:00,2026-01-14 16:45:00
+1006,maria@example.com, Maria ,Garcia,es,2026-01-15 08:30:00,2026-01-15 08:30:00
+1007,alex@example.com,Alex,Taylor,,2026-01-16 18:10:00,2026-01-16 18:10:00
+1008,sam@example.com,Sam,Lee,CA,2026-01-17 07:50:00,2026-01-17 07:50:00

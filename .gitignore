@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.python-version
+
+# Environment variables
+.env
+
+# DuckDB database
+*.duckdb
+*.duckdb.wal
+
+# Generated data
+data/generated/
+
+# Logs
+logs/
+*.log
+
+# dbt artifacts
+warehouse/target/
+warehouse/logs/
+warehouse/dbt_packages/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
