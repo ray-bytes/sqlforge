@@ -1,0 +1,31 @@
+version: 2
+
+models:
+
+  - name: base_orders
+
+    description: >
+      Standardized and deduplicated order records
+      derived from the raw ecommerce orders source.
+
+    columns:
+
+      - name: order_id
+        description: Unique order identifier.
+        tests:
+          - not_null
+          - unique
+
+      - name: customer_id
+        description: Customer who placed the order.
+        tests:
+          - not_null
+
+      - name: order_date
+        description: Timestamp when the order was placed.
+
+      - name: order_status
+        description: Standardized order status.
+
+      - name: payment_method
+        description: Standardized payment method.

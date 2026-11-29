@@ -1,0 +1,35 @@
+version: 2
+
+models:
+
+  - name: base_products
+
+    description: >
+      Standardized and deduplicated product catalogue
+      derived from the raw ecommerce products source.
+
+    columns:
+
+      - name: product_id
+        description: Unique product identifier.
+        tests:
+          - not_null
+          - unique
+
+      - name: product_name
+        description: Standardized product name.
+
+      - name: category
+        description: Standardized product category.
+
+      - name: unit_price
+        description: Standardized product selling price.
+
+      - name: cost_price
+        description: Standardized product cost.
+
+      - name: is_active
+        description: Indicates whether the product is active.
+
+      - name: created_at
+        description: Product creation timestamp.
