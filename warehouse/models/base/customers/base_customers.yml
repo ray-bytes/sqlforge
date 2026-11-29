@@ -1,0 +1,35 @@
+version: 2
+
+models:
+
+  - name: base_customers
+
+    description: >
+      Standardized and deduplicated customer records
+      derived from the raw ecommerce customers source.
+
+    columns:
+
+      - name: customer_id
+        description: Unique customer identifier.
+        tests:
+          - not_null
+          - unique
+
+      - name: first_name
+        description: Standardized customer first name.
+
+      - name: last_name
+        description: Standardized customer last name.
+
+      - name: email
+        description: Lowercase and trimmed customer email.
+
+      - name: country_code
+        description: Standardized uppercase country code.
+
+      - name: created_at
+        description: Customer creation timestamp.
+
+      - name: updated_at
+        description: Timestamp of the latest customer record update.
